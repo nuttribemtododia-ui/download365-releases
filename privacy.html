@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="google" content="notranslate">
+<title>DOWNLOAD 365 — Política de privacidade / Privacy policy — EVANDRO 365</title>
+<style>
+body{font-family:system-ui,Segoe UI,sans-serif;max-width:760px;margin:32px auto;padding:0 16px;line-height:1.6;color:#0f172a}
+h1{font-size:26px} h2{font-size:19px;margin-top:28px} nav a{margin-right:14px}
+code{background:#f1f5f9;padding:1px 5px;border-radius:4px} table{border-collapse:collapse;width:100%} td,th{border:1px solid #cbd5e1;padding:6px 8px;text-align:left;font-size:14px;vertical-align:top}
+.note{background:#f8fafc;border-left:4px solid #2563eb;padding:8px 12px}
+</style>
+</head>
+<body class="notranslate" translate="no">
+<nav><a href="index.html">DOWNLOAD 365</a><a href="privacy.html">Privacidade / Privacy</a></nav>
+
+<h1>Política de privacidade — DOWNLOAD 365</h1>
+<p>Responsável: <strong>EVANDRO 365</strong>. Contato: <a href="mailto:evandrochips@hotmail.com">evandrochips@hotmail.com</a>. Última atualização: 2026-12-06. Vale para a extensão "DOWNLOAD 365" (Microsoft Edge e navegadores Chromium) e para o aplicativo desktop DOWNLOAD 365 para Windows, com o qual ela trabalha.</p>
+<div class="note"><strong>Resumo:</strong> a extensão e o aplicativo não têm servidor próprio, não enviam dados ao desenvolvedor, não usam análise de uso, anúncios nem rastreamento e não vendem dados. O que é lido no navegador fica no seu computador e só é entregue ao aplicativo DOWNLOAD 365 instalado nele. A única comunicação externa é a do aplicativo com os servidores dos sites de onde você escolheu baixar (e, se você acionar, com o GitHub para atualizar o motor yt-dlp).</div>
+
+<h2>1. Dados tratados pela extensão (processamento local)</h2>
+<table>
+<tr><th>Categoria</th><th>O que é</th><th>Para quê</th></tr>
+<tr><td>URLs</td><td>Endereço de vídeos, áudios e links que você escolhe baixar e da página onde estão (inclui parâmetros do endereço, quando houver).</td><td>Enviar ao aplicativo o item que você pediu para baixar.</td></tr>
+<tr><td>Conteúdo do site (mídia)</td><td>Leitura, na página aberta, dos elementos de vídeo e áudio (endereço de origem), de links que apontam para arquivos de mídia, da lista de recursos carregados pela página e do título da página (usado para reconhecer e nomear a mídia). O texto, as imagens, os formulários e o corpo das respostas não são lidos nem guardados. O conteúdo da mídia em si (o arquivo de vídeo ou áudio) não passa pela extensão: é baixado pelo aplicativo.</td><td>Detectar mídia compatível e exibir o botão "Baixar vídeo".</td></tr>
+<tr><td>Atividade de rede</td><td>Cabeçalho <code>Content-Type</code> das respostas e endereço da requisição (via <code>webRequest</code>), para reconhecer MP4, WebM, áudio, HLS e DASH. Nenhum outro cabeçalho é guardado.</td><td>Detectar mídia compatível.</td></tr>
+<tr><td>Atividade do usuário</td><td>Seus cliques no botão flutuante, no ícone da extensão e no menu "Baixar com DOWNLOAD 365". Se você ativar a captura automática: endereço, nome sugerido e página de origem dos downloads comuns do navegador.</td><td>Executar a ação pedida; na captura automática, redirecionar o download ao aplicativo e só então cancelar o do navegador.</td></tr>
+<tr><td>Configurações</td><td>Extensão ligada/desligada, botão flutuante, captura automática e sua escolha de consentimento (com data), lista de sites desativados, endereço da API local e, se você informar, o token da API local.</td><td>Funcionamento da extensão.</td></tr>
+</table>
+<p><strong>Dados pessoais incidentais.</strong> A extensão não procura nem coleta dados pessoais como identificação, saúde, dados financeiros, comunicações pessoais ou localização. Porém endereços (URLs), títulos de página e nomes de arquivo escolhidos por você podem conter, por acaso, informações pessoais (por exemplo, um nome ou identificador no endereço). Se isso ocorrer, esses dados são tratados exatamente como os demais da seção 1: só localmente e entregues ao aplicativo no seu computador, sem envio ao desenvolvedor.</p><p><strong>Credenciais.</strong> A extensão não lê, não captura e não armazena senhas, cookies de sessão nem credenciais de contas de terceiros (sites, bancos, e-mail). O <em>token da API local</em> é outra coisa: é a credencial do próprio aplicativo DOWNLOAD 365, gerada no seu computador e, se você optar pelo modo alternativo, digitada por você nas opções. Fica no armazenamento do navegador e só é enviado ao endereço de loopback da API local (veja a seção 3). A extensão não grava histórico de navegação.</p>
+
+<h2>2. Armazenamento</h2>
+<ul>
+<li><strong>Na extensão:</strong> as mídias detectadas ficam apenas em memória, por aba, e são descartadas ao recarregar ou fechar a aba. Em <code>storage.local</code> ficam somente as configurações da seção 1. O token da API local fica no armazenamento do navegador, sem criptografia adicional, e é usado só para falar com a API local.</li>
+<li><strong>No aplicativo (seu computador):</strong> fila e histórico de downloads (endereço, nome do arquivo, estado, tamanho, resultado), configurações e o token da API local, em <code>%LOCALAPPDATA%\EVANDRO365\DOWNLOAD365</code>, e os arquivos baixados na pasta que você definir. Esses dados não são enviados a ninguém. Você pode apagá-los pelo aplicativo ou removendo a pasta.</li>
+</ul>
+
+<h2>3. Transmissão e destinatários</h2>
+<table>
+<tr><th>Destino</th><th>O quê</th><th>Quando</th></tr>
+<tr><td>Aplicativo DOWNLOAD 365 no mesmo computador, por Native Messaging</td><td>URL a baixar, nome do arquivo, formato pedido, página de origem</td><td>Quando você clica em baixar, usa o menu de contexto ou, se ativada, na captura automática.</td></tr>
+<tr><td>API local em <code>127.0.0.1</code> (alternativa)</td><td>O mesmo, com o token</td><td>Só se o Native Messaging não responder e o token estiver configurado. A extensão só aceita endereço de loopback (<code>127.0.0.1</code>, <code>localhost</code> ou <code>[::1]</code>, via http) e recusa qualquer destino externo, de modo que o token nunca é enviado para fora do seu computador.</td></tr>
+<tr><td>Servidores de origem dos downloads (sites que você escolheu)</td><td>A requisição do arquivo feita pelo aplicativo, com o endereço pedido; o servidor de origem pode registrar seu IP, como em qualquer download.</td><td>Quando o aplicativo baixa o arquivo que você pediu. Cada site tem a própria política de privacidade.</td></tr>
+<tr><td>GitHub Releases (<code>github.com/nuttribemtododia-ui/download365-releases</code>, arquivo <code>latest.json</code>)</td><td>Consulta ao manifesto de atualização do aplicativo (somente leitura; o GitHub pode registrar seu IP e a versão do app na requisição, como em qualquer acesso web). Nenhum dado pessoal ou do seu histórico é enviado.</td><td>Ao iniciar o aplicativo e a cada 6 horas, se a verificação automática estiver ativa. O pacote só é baixado e instalado quando você clica em "Atualizar agora".</td></tr>
+<tr><td>GitHub (<code>api.github.com</code>, <code>github.com</code>) — também o instalador do app e a página de instalação</td><td>Consulta e download de versão do motor yt-dlp. Nenhum dado pessoal ou do seu histórico.</td><td>Quando você aciona o atualizador de motores.</td></tr>
+<tr><td>Servidores do desenvolvedor ou de terceiros para análise, anúncios ou rastreamento</td><td>Nada</td><td>Nunca</td></tr>
+</table>
+
+<h2>4. Seus controles</h2>
+<ul>
+<li>A captura automática de downloads é opcional, começa desligada e pode ser mudada a qualquer momento nas Configurações da extensão.</li>
+<li>Você pode desativar a extensão, desativar o botão flutuante, desativar a captura em sites específicos e remover a extensão quando quiser. Desinstalar o aplicativo remove o registro do Native Messaging.</li>
+<li>Para apagar os dados do aplicativo, limpe o histórico no aplicativo ou remova a pasta indicada na seção 2.</li>
+</ul>
+
+<h2>5. Compromissos</h2>
+<ul>
+<li>Não vendo nem transfiro dados de usuários a terceiros, exceto o uso aprovado descrito aqui (envio ao aplicativo local e requisição ao site de origem escolhido por você).</li>
+<li>Não uso nem transfiro dados para fins alheios à finalidade única: levar ao aplicativo o que você escolheu baixar.</li>
+<li>Não uso dados para determinar crédito ou para empréstimos.</li>
+<li>Não uso código remoto: todo o código está no pacote da extensão.</li>
+</ul>
+
+<h2>6. Crianças e alterações</h2>
+<p>O produto não é dirigido a crianças. Alterações desta política serão publicadas nesta página, com nova data de atualização.</p>
+
+<h2>7. Contato</h2>
+<p>EVANDRO 365 — <a href="mailto:evandrochips@hotmail.com">evandrochips@hotmail.com</a></p>
+
+<hr>
+
+<h1>Privacy policy — DOWNLOAD 365</h1>
+<p>Controller: <strong>EVANDRO 365</strong>. Contact: <a href="mailto:evandrochips@hotmail.com">evandrochips@hotmail.com</a>. Last updated: 2026-12-01. Applies to the "DOWNLOAD 365" extension (Microsoft Edge and Chromium browsers) and to the DOWNLOAD 365 Windows desktop app it works with.</p>
+<div class="note"><strong>Summary:</strong> the extension and the app have no server of their own, send no data to the developer, use no analytics, ads or tracking, and sell no data. What is read in the browser stays on your computer and is handed only to the DOWNLOAD 365 app installed on it. The only external communication is the app contacting the servers of the sites you chose to download from (and GitHub, if you trigger the yt-dlp engine updater).</div>
+
+<h2>1. Data handled by the extension (processed locally)</h2>
+<table>
+<tr><th>Category</th><th>What it is</th><th>Purpose</th></tr>
+<tr><td>URLs</td><td>Address of videos, audio and links you choose to download and of the page they are on (including address parameters, if any).</td><td>Send the item you asked for to the app.</td></tr>
+<tr><td>Website content (media)</td><td>On the open page, the extension reads video and audio elements (source address), links pointing to media files, the list of resources the page loaded, and the page title (used to recognize and name the media). Page text, images, forms and response bodies are not read or stored. The media content itself (the video or audio file) does not pass through the extension: the app downloads it.</td><td>Detect compatible media and show the "Download video" button.</td></tr>
+<tr><td>Network activity</td><td>The <code>Content-Type</code> response header and request address (via <code>webRequest</code>) to recognize MP4, WebM, audio, HLS and DASH. No other header is stored.</td><td>Detect compatible media.</td></tr>
+<tr><td>User activity</td><td>Your clicks on the floating button, the extension icon and the "Baixar com DOWNLOAD 365" menu. If you enable automatic capture: address, suggested name and source page of regular browser downloads.</td><td>Carry out the requested action; with automatic capture, redirect the download to the app and only then cancel the browser's.</td></tr>
+<tr><td>Settings</td><td>Extension on/off, floating button, automatic capture and your consent choice (with date), disabled-sites list, local API address and, if you enter it, the local API token.</td><td>Make the extension work.</td></tr>
+</table>
+<p><strong>Incidental personal data.</strong> The extension does not look for or collect personal data such as identity, health, financial data, personal communications or location. However, addresses (URLs), page titles and file names you choose may incidentally contain personal information (for example a name or identifier in an address). If so, that data is handled exactly like the rest of section 1: locally only and handed to the app on your computer, never sent to the developer.</p><p><strong>Credentials.</strong> The extension does not read, capture or store passwords, session cookies or third-party account credentials (sites, banks, email). The <em>local API token</em> is different: it is the DOWNLOAD 365 app's own credential, generated on your computer and, if you choose the fallback mode, typed by you in the options. It stays in browser storage and is sent only to the loopback address of the local API (see section 3). The extension does not store browsing history.</p>
+
+<h2>2. Storage</h2>
+<ul>
+<li><strong>In the extension:</strong> detected media is kept only in memory, per tab, and discarded when the tab reloads or closes. <code>storage.local</code> holds only the settings listed in section 1. The local API token is kept in browser storage with no extra encryption and is used only to talk to the local API.</li>
+<li><strong>In the app (your computer):</strong> download queue and history (address, file name, state, size, result), settings and the local API token, in <code>%LOCALAPPDATA%\EVANDRO365\DOWNLOAD365</code>, and downloaded files in the folder you choose. This data is sent to no one. You can delete it from the app or by removing the folder.</li>
+</ul>
+
+<h2>3. Transmission and recipients</h2>
+<table>
+<tr><th>Destination</th><th>What</th><th>When</th></tr>
+<tr><td>DOWNLOAD 365 app on the same computer, via Native Messaging</td><td>URL to download, file name, requested format, source page</td><td>When you click download, use the context menu or, if enabled, automatic capture.</td></tr>
+<tr><td>Local API at <code>127.0.0.1</code> (fallback)</td><td>The same, with the token</td><td>Only if Native Messaging does not respond and the token is set. The extension accepts only a loopback address (<code>127.0.0.1</code>, <code>localhost</code> or <code>[::1]</code>, over http) and rejects any external destination, so the token is never sent outside your computer.</td></tr>
+<tr><td>Origin servers of downloads (sites you chose)</td><td>The file request made by the app, with the requested address; the origin server may log your IP, as with any download.</td><td>When the app downloads the file you asked for. Each site has its own privacy policy.</td></tr>
+<tr><td>GitHub Releases (<code>github.com/nuttribemtododia-ui/download365-releases</code>, arquivo <code>latest.json</code>)</td><td>Read-only query of the app update manifest (GitHub may log your IP and the app version, as with any web request). No personal data or history is sent.</td><td>When the app starts and every 6 hours, if automatic checking is on. The package is downloaded and installed only when you click "Update now".</td></tr>
+<tr><td>GitHub (<code>api.github.com</code>, <code>github.com</code>) — também o instalador do app e a página de instalação</td><td>Lookup and download of a yt-dlp engine release. No personal data or history is sent.</td><td>Only when you trigger the engine updater.</td></tr>
+<tr><td>Developer or third-party servers for analytics, ads or tracking</td><td>Nothing</td><td>Never</td></tr>
+</table>
+
+<h2>4. Your controls</h2>
+<ul>
+<li>Automatic download capture is optional, off by default and can be changed at any time in the extension settings.</li>
+<li>You can disable the extension, disable the floating button, disable capture on specific sites and remove the extension at any time. Uninstalling the app removes the Native Messaging registration.</li>
+<li>To erase the app's data, clear the history in the app or remove the folder given in section 2.</li>
+</ul>
+
+<h2>5. Commitments</h2>
+<ul>
+<li>I do not sell or transfer user data to third parties, other than the approved use described here (sending to the local app and requesting the origin site you chose).</li>
+<li>I do not use or transfer data for purposes unrelated to the single purpose: taking what you chose to download to the app.</li>
+<li>I do not use data to determine creditworthiness or for lending.</li>
+<li>I do not use remote code: all code is in the extension package.</li>
+</ul>
+
+<h2>6. Children and changes</h2>
+<p>The product is not directed at children. Changes to this policy will be posted on this page with a new update date.</p>
+
+<h2>7. Contact</h2>
+<p>EVANDRO 365 — <a href="mailto:evandrochips@hotmail.com">evandrochips@hotmail.com</a></p>
+
+</body>
+</html>
